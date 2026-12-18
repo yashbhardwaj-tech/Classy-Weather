@@ -1,70 +1,46 @@
-# Getting Started with Create React App
+# Classy Weather
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React weather app that shows a daily forecast for any location you search for, using the free [Open-Meteo](https://open-meteo.com/) APIs.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Search for a city or place by name
+- Daily forecast with maximum and minimum temperatures
+- Weather icons mapped from WMO weather codes (sunny, cloudy, rain, snow, thunderstorms and more)
+- Country flag shown next to the location name
+- Remembers your last searched location with `localStorage`
+- Loading state while the forecast is fetched
 
-### `npm start`
+## How it works
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+1. The app sends your search text to the Open-Meteo **geocoding API** to find the location's latitude, longitude and timezone.
+2. It then calls the Open-Meteo **forecast API** for daily weather codes and temperatures.
+3. Results are rendered as a clean daily forecast list.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech stack
 
-### `npm test`
+- React 18 (class components, state and lifecycle methods)
+- JavaScript
+- Create React App
+- Open-Meteo geocoding and forecast APIs
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Run locally
 
-### `npm run build`
+```bash
+npm install
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Then open http://localhost:3000 in your browser. No API key is needed.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## What I learned
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Fetching and chaining two APIs (geocoding first, then forecast)
+- Managing loading and error states in React
+- Working with dates, timezones and `Intl.DateTimeFormat`
+- Persisting user input with `localStorage`
 
-### `npm run eject`
+## Author
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Yash Bhardwaj** — Frontend Developer (React · TypeScript)
+[LinkedIn](https://www.linkedin.com/in/yash-bhardwaj-123646259) · [GitHub](https://github.com/yashbhardwaj-tech)
